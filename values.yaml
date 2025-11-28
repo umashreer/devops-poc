@@ -1,0 +1,9 @@
+replicaCount: 1
+
+image: umashreer/myapp
+
+tag: v1.2
+
+port: 5000
+
+targetport: 5000
